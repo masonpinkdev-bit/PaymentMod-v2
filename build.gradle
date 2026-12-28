@@ -1,11 +1,12 @@
-plugins { id 'fabric-loom' version '1.9.2' }
-version = '1.0.0'
+plugins { id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT' }
+version = '2.0.0'
 group = 'com.donutfx'
 base { archivesName = 'DonutPaymentEffects' }
 dependencies {
-    minecraft 'com.mojang:minecraft:1.21.4'
-    mappings 'net.fabricmc:yarn:1.21.4+build.8:v2'
-    modImplementation 'net.fabricmc:fabric-loader:0.16.10'
-    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.119.2+1.21.4'
+    minecraft 'com.mojang:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.19.5'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.170.0+26.3'
 }
-tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
+// old 1.21.4 files may still be in the repository; leave them out
+sourceSets.main.java.exclude 'com/donutfx/fx/**', 'com/donutfx/ui/**'
+tasks.withType(JavaCompile).configureEach { options.release = 25; options.encoding = 'UTF-8' }

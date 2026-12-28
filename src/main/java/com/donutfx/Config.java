@@ -16,7 +16,7 @@ public final class Config {
     public long minimumPayment = 1_000_000L;
     public float particleDensity = 1f, swarmIntensity = 1f, animationSpeed = 1f, durationMultiplier = 1f,
             hologramScale = 1f, volume = 0.8f, cooldownSeconds = 0f, duplicateWindowSeconds = 1.5f;
-    public int maxSimultaneous = 3, maxQuadsPerFrame = 6000;
+    public int maxSimultaneous = 3, maxQuadsPerFrame = 20000;
     public List<Tiers.Tier> tiers = Tiers.defaults();
     public Map<Variant, Boolean> enabledVariants = new EnumMap<>(Variant.class);
     public Map<Variant, Float> variantVolume = new EnumMap<>(Variant.class);
